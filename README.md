@@ -9,4 +9,4 @@ Cara menjalankan project:
 5.  Lihat dokumentasi pada: http://127.0.0.1:8000/docs
 
 live api url:
-https://dwiwahyu.my.id/pet-adoption-api
+http://103.247.10.34:8000/docs
